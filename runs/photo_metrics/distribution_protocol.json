@@ -1,0 +1,142 @@
+{
+  "package": "clean-fid==0.1.35",
+  "torch": "2.14.0+cu130",
+  "device": "cpu",
+  "source": "https://github.com/GaParmar/clean-fid",
+  "weights_url": "https://nvlabs-fi-cdn.nvidia.com/stylegan2-ada-pytorch/pretrained/metrics/inception-2015-12-05.pt",
+  "weights_sha256": "f58cb9b6ec323ed63459aa4fb441fe750cfe39fafad6da5cb504a16f19e958f4",
+  "features": "2048-dimensional pooled Inception-v3 activations. Clean-FID mode clean (PIL bicubic RGB resize to 299). Both sides retain their stored letterboxing.",
+  "fid": "Sample mean and covariance (ddof=1). For n<2048 the cross-covariance trace uses the equivalent sample-space singular values.",
+  "kid": "Clean-FID polynomial kernel (x.dot(y)/2048+1)^3. Within-set diagonals omitted. kid is unscaled. kid_x1000 is 1000 times kid.",
+  "kid_subset_size": 12,
+  "kid_subsets": 1,
+  "kid_seed": 342,
+  "aggregation": "Each run compares the same source photos to one generation per source per arm. Summary is the arithmetic mean across runs.",
+  "excluded_triplets": [],
+  "cases": {
+    "generation": [
+      {
+        "source": "coco_000000027696",
+        "case": "coco_000000027696_mixed_3",
+        "seed": 558236024
+      },
+      {
+        "source": "coco_000000051326",
+        "case": "coco_000000051326_erase_3",
+        "seed": 307669347
+      },
+      {
+        "source": "coco_000000072795",
+        "case": "coco_000000072795_erase_1",
+        "seed": 897675442
+      },
+      {
+        "source": "coco_000000281414",
+        "case": "coco_000000281414_extra_1",
+        "seed": 393098416
+      },
+      {
+        "source": "coco_000000329447",
+        "case": "coco_000000329447_extra_3",
+        "seed": 161647439
+      },
+      {
+        "source": "coco_000000334006",
+        "case": "coco_000000334006_erase_2",
+        "seed": 315432841
+      },
+      {
+        "source": "coco_000000356505",
+        "case": "coco_000000356505_warp_3",
+        "seed": 69220770
+      },
+      {
+        "source": "coco_000000360951",
+        "case": "coco_000000360951_extra_2",
+        "seed": 1311864321
+      },
+      {
+        "source": "coco_000000407646",
+        "case": "coco_000000407646_warp_1",
+        "seed": 420088718
+      },
+      {
+        "source": "coco_000000449432",
+        "case": "coco_000000449432_mixed_1",
+        "seed": 1361050515
+      },
+      {
+        "source": "coco_000000465806",
+        "case": "coco_000000465806_mixed_2",
+        "seed": 2124381769
+      },
+      {
+        "source": "coco_000000516916",
+        "case": "coco_000000516916_warp_2",
+        "seed": 793567271
+      }
+    ],
+    "generation_repeat": [
+      {
+        "source": "coco_000000027696",
+        "case": "coco_000000027696_mixed_3",
+        "seed": 559236027
+      },
+      {
+        "source": "coco_000000051326",
+        "case": "coco_000000051326_erase_3",
+        "seed": 308669350
+      },
+      {
+        "source": "coco_000000072795",
+        "case": "coco_000000072795_erase_1",
+        "seed": 898675445
+      },
+      {
+        "source": "coco_000000281414",
+        "case": "coco_000000281414_extra_1",
+        "seed": 394098419
+      },
+      {
+        "source": "coco_000000329447",
+        "case": "coco_000000329447_extra_3",
+        "seed": 162647442
+      },
+      {
+        "source": "coco_000000334006",
+        "case": "coco_000000334006_erase_2",
+        "seed": 316432844
+      },
+      {
+        "source": "coco_000000356505",
+        "case": "coco_000000356505_warp_3",
+        "seed": 70220773
+      },
+      {
+        "source": "coco_000000360951",
+        "case": "coco_000000360951_extra_2",
+        "seed": 1312864324
+      },
+      {
+        "source": "coco_000000407646",
+        "case": "coco_000000407646_warp_1",
+        "seed": 421088721
+      },
+      {
+        "source": "coco_000000449432",
+        "case": "coco_000000449432_mixed_1",
+        "seed": 1362050518
+      },
+      {
+        "source": "coco_000000465806",
+        "case": "coco_000000465806_mixed_2",
+        "seed": 2125381772
+      },
+      {
+        "source": "coco_000000516916",
+        "case": "coco_000000516916_warp_2",
+        "seed": 794567274
+      }
+    ]
+  }
+}

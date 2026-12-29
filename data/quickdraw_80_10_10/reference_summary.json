@@ -1,0 +1,27 @@
+{
+  "seed": 342,
+  "source_sqlite_sha256": "b9b08469cc87fb365b7cf0bb1485f9f439768f3bb6c0b05ec74c8980daf5f1e5",
+  "sqlite_sha256": "0eadb167742f1827e2ca3c8967a77b2546b08093adbcb35e130c4941cf0ae3ef",
+  "counts": {
+    "train": 83200,
+    "val": 10400,
+    "test": 10400
+  },
+  "total_unique_drawings": 104000,
+  "per_category_per_split": {
+    "train": 4160,
+    "val": 520,
+    "test": 520
+  },
+  "categories": 20,
+  "retained_original_val": 2000,
+  "retained_original_test": 2000,
+  "verified": [
+    "sqlite_integrity",
+    "identical_source_ids_strokes_and_raster_hashes",
+    "globally_unique_ids_and_raster_hashes",
+    "unchanged_original_holdout_ids_and_indices",
+    "balanced_categories",
+    "contiguous_indices"
+  ]
+}

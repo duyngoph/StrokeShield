@@ -1,0 +1,792 @@
+{
+  "recipe": {
+    "architecture": "PromptRepair",
+    "version": 1,
+    "db_sha256": "0eadb167742f1827e2ca3c8967a77b2546b08093adbcb35e130c4941cf0ae3ef",
+    "reference_sha256": "b81bb3b0b0121f4dcee208f49a5724fd2c57e7e645cb2ef00c037aeb55d5e80e",
+    "torch": "2.14.0+cu130",
+    "code_sha256": {
+      "train_vit_matched.py": "cbb9f918a8eb759e9090ef62b4d1596babf5b9a9520d6576a332b90a9d31bdb5",
+      "repair.py": "46cad093b124955e67176cfe620289226f913d0fa4710604e356c008a50cee52",
+      "train_llava_repair.py": "b9b0bf2c96624550f98cdb6e5a5731503efd0a9aa3f9412101a5c37f0e2bae8b",
+      "compact_dataset.py": "9db505531e55e5cc9f58d8b981e6a4d73ccc539df5e109acb61a5a13cea603bf",
+      "quickdraw_raster.py": "89ecd8895fd4bbceb2137c72f8115192a399585bbe5a2493215498b3e131efb6",
+      "prepare_sketch_data.py": "7b013162b4f8ab03c5a3a57da22aa8e69ab8901935a192f733bc51f088ea51fe"
+    },
+    "text_encoder_files": {
+      "tokenizer/tokenizer_config.json": "00439066fcba73de57644cf41e4e3b9f2dbb09d7f3fc2005898ba52399045882",
+      "tokenizer/special_tokens_map.json": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac",
+      "tokenizer/vocab.json": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+      "tokenizer/merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "text_encoder/config.json": "845df614cb9327ae7bbea027316246fae917827407da6df13572e41b5f93b4cc",
+      "text_encoder/model.fp16.safetensors": "77795e2023adcf39bc29a884661950380bd093cf0750a966d473d1718dc9ef4e"
+    },
+    "size": 256,
+    "seed": 342,
+    "batch_size": 32,
+    "lr": 0.001,
+    "epochs": 3,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 2.0,
+    "prompt_dropout": 0.0,
+    "thresholds": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "train_sources": 83200,
+    "validation_sources": 10400,
+    "train_variants": [
+      [
+        "identity",
+        0
+      ],
+      [
+        "erase",
+        1
+      ],
+      [
+        "erase",
+        2
+      ],
+      [
+        "erase",
+        3
+      ],
+      [
+        "extra",
+        1
+      ],
+      [
+        "extra",
+        2
+      ],
+      [
+        "extra",
+        3
+      ],
+      [
+        "mixed",
+        1
+      ],
+      [
+        "mixed",
+        2
+      ],
+      [
+        "mixed",
+        3
+      ]
+    ],
+    "validation_variants": [
+      [
+        "identity",
+        0
+      ],
+      [
+        "erase",
+        1
+      ],
+      [
+        "erase",
+        2
+      ],
+      [
+        "erase",
+        3
+      ],
+      [
+        "extra",
+        1
+      ],
+      [
+        "extra",
+        2
+      ],
+      [
+        "extra",
+        3
+      ],
+      [
+        "mixed",
+        1
+      ],
+      [
+        "mixed",
+        2
+      ],
+      [
+        "mixed",
+        3
+      ],
+      [
+        "warp",
+        1
+      ],
+      [
+        "warp",
+        2
+      ],
+      [
+        "warp",
+        3
+      ]
+    ],
+    "precision": "bf16 autocast",
+    "trainable_parameters": 168593
+  },
+  "history": [
+    {
+      "threshold": 0.5,
+      "raw": {
+        "sources": 10400,
+        "macro_stroke_f1": 0.5000818069224253,
+        "missing_ink_recall": 0.0,
+        "added_ink_removal": 0.0,
+        "surviving_ink_retention": 1.0
+      },
+      "repaired": {
+        "sources": 10400,
+        "macro_stroke_f1": 0.712948383828488,
+        "missing_ink_recall": 0.025122874246773882,
+        "added_ink_removal": 0.8584801170045756,
+        "surviving_ink_retention": 0.9355123665645342
+      },
+      "raw_by_variant": {
+        "identity_0": {
+          "sources": 800,
+          "macro_stroke_f1": 1.0,
+          "missing_ink_recall": null,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "erase_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9832711548162985,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "erase_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9227338238943819,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "erase_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.8133376070311651,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "extra_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.5603739769600876,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "extra_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.38590348964435867,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "extra_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.29208697571619757,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "mixed_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.537923971484237,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "mixed_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.34042641145970093,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "mixed_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.22081138083834914,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "warp_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.23153483432639552,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "warp_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.1261132618410132,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "warp_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.08654660197934422,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        }
+      },
+      "repaired_by_variant": {
+        "identity_0": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9962379197513015,
+          "missing_ink_recall": null,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.9948178255189433
+        },
+        "erase_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9814181009884443,
+          "missing_ink_recall": 0.29824077901795965,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.9966062347346933
+        },
+        "erase_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9227838621098047,
+          "missing_ink_recall": 0.1431748506105482,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.9972481886655034
+        },
+        "erase_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.8166039293281835,
+          "missing_ink_recall": 0.082225826456137,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.9981581086103317
+        },
+        "extra_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.938587937700503,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.9596170244239596,
+          "surviving_ink_retention": 0.9429395848517828
+        },
+        "extra_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.8930606817291432,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.9698709390486858,
+          "surviving_ink_retention": 0.8873602763658568
+        },
+        "extra_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.85042765479129,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.9720666843050035,
+          "surviving_ink_retention": 0.8448297927718189
+        },
+        "mixed_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9213649657809632,
+          "missing_ink_recall": 0.24088876201351223,
+          "added_ink_removal": 0.960359435848858,
+          "surviving_ink_retention": 0.9409919093057111
+        },
+        "mixed_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.8199065433600881,
+          "missing_ink_recall": 0.09480659683939728,
+          "added_ink_removal": 0.966099962594817,
+          "surviving_ink_retention": 0.8856446447204274
+        },
+        "mixed_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.6824561748257814,
+          "missing_ink_recall": 0.038365992132476906,
+          "added_ink_removal": 0.9683436773836388,
+          "surviving_ink_retention": 0.835626031615033
+        },
+        "warp_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.23175413717018079,
+          "missing_ink_recall": 0.0017675451105487747,
+          "added_ink_removal": 0.003642455548081682,
+          "surviving_ink_retention": 0.995786675883934
+        },
+        "warp_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.12661803570364077,
+          "missing_ink_recall": 0.0016454214044060369,
+          "added_ink_removal": 0.008891344834030378,
+          "surviving_ink_retention": 0.9925967923067698
+        },
+        "warp_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.0871090465310207,
+          "missing_ink_recall": 0.001616871704745167,
+          "added_ink_removal": 0.022283841772161715,
+          "surviving_ink_retention": 0.98557622730708
+        }
+      },
+      "threshold_macro_f1": {
+        "0.3": 0.7113608376729551,
+        "0.4": 0.7128080051302147,
+        "0.5": 0.712948383828488,
+        "0.6": 0.711981766825337,
+        "0.7": 0.7096200718382711,
+        "0.8": 0.7051027303754032,
+        "0.9": 0.6938636313092139
+      },
+      "epoch": 1,
+      "updates": 2600,
+      "training_sources": 83200,
+      "train_loss": 0.20176727807006012
+    },
+    {
+      "threshold": 0.4,
+      "raw": {
+        "sources": 10400,
+        "macro_stroke_f1": 0.5000818069224253,
+        "missing_ink_recall": 0.0,
+        "added_ink_removal": 0.0,
+        "surviving_ink_retention": 1.0
+      },
+      "repaired": {
+        "sources": 10400,
+        "macro_stroke_f1": 0.7217984976642073,
+        "missing_ink_recall": 0.04821057959178308,
+        "added_ink_removal": 0.8651630099800796,
+        "surviving_ink_retention": 0.9433187824358865
+      },
+      "raw_by_variant": {
+        "identity_0": {
+          "sources": 800,
+          "macro_stroke_f1": 1.0,
+          "missing_ink_recall": null,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "erase_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9832711548162985,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "erase_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9227338238943819,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "erase_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.8133376070311651,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "extra_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.5603739769600876,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "extra_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.38590348964435867,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "extra_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.29208697571619757,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "mixed_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.537923971484237,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "mixed_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.34042641145970093,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "mixed_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.22081138083834914,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "warp_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.23153483432639552,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "warp_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.1261132618410132,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "warp_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.08654660197934422,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        }
+      },
+      "repaired_by_variant": {
+        "identity_0": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9964957633999615,
+          "missing_ink_recall": null,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.9957395848454057
+        },
+        "erase_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9813467223893,
+          "missing_ink_recall": 0.49653208396490744,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.9968938419605669
+        },
+        "erase_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9204532292511937,
+          "missing_ink_recall": 0.2827123928293063,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.9971657991045902
+        },
+        "erase_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.8164917641080968,
+          "missing_ink_recall": 0.15391403902113246,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.9982418309462258
+        },
+        "extra_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9504932070262931,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.9715871365502443,
+          "surviving_ink_retention": 0.9488560103494657
+        },
+        "extra_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9116654139281464,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.9769614267126194,
+          "surviving_ink_retention": 0.9037285078618397
+        },
+        "extra_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.8771876779921751,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.9777050663132164,
+          "surviving_ink_retention": 0.8714454780369189
+        },
+        "mixed_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9342901829718271,
+          "missing_ink_recall": 0.40393948044533257,
+          "added_ink_removal": 0.9726640616777181,
+          "surviving_ink_retention": 0.9462246152793825
+        },
+        "mixed_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.8390040978538361,
+          "missing_ink_recall": 0.18468623667769202,
+          "added_ink_removal": 0.9750899293542474,
+          "surviving_ink_retention": 0.8951047224681784
+        },
+        "mixed_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.7076222646203199,
+          "missing_ink_recall": 0.07635909098070934,
+          "added_ink_removal": 0.9762942017977765,
+          "surviving_ink_retention": 0.8488505427882174
+        },
+        "warp_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.2323811247180582,
+          "missing_ink_recall": 0.003500574951724038,
+          "added_ink_removal": 0.0021104122737516566,
+          "surviving_ink_retention": 0.9983551945459205
+        },
+        "warp_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.12755756792105508,
+          "missing_ink_recall": 0.004393728612355884,
+          "added_ink_removal": 0.005458212773635608,
+          "surviving_ink_retention": 0.9957695956038685
+        },
+        "warp_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.0883914534544313,
+          "missing_ink_recall": 0.005194297988674087,
+          "added_ink_removal": 0.014447509913665427,
+          "surviving_ink_retention": 0.9917187927125376
+        }
+      },
+      "threshold_macro_f1": {
+        "0.3": 0.7206761659869734,
+        "0.4": 0.7217984976642073,
+        "0.5": 0.7216648137317356,
+        "0.6": 0.7205312386744939,
+        "0.7": 0.7182212764894906,
+        "0.8": 0.714094142429503,
+        "0.9": 0.7047776810182386
+      },
+      "epoch": 2,
+      "updates": 5200,
+      "training_sources": 83200,
+      "train_loss": 0.13088167782013232
+    },
+    {
+      "threshold": 0.4,
+      "raw": {
+        "sources": 10400,
+        "macro_stroke_f1": 0.5000818069224253,
+        "missing_ink_recall": 0.0,
+        "added_ink_removal": 0.0,
+        "surviving_ink_retention": 1.0
+      },
+      "repaired": {
+        "sources": 10400,
+        "macro_stroke_f1": 0.7213334105557881,
+        "missing_ink_recall": 0.05716261139201609,
+        "added_ink_removal": 0.8730649837308049,
+        "surviving_ink_retention": 0.9282058490202157
+      },
+      "raw_by_variant": {
+        "identity_0": {
+          "sources": 800,
+          "macro_stroke_f1": 1.0,
+          "missing_ink_recall": null,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "erase_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9832711548162985,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "erase_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9227338238943819,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "erase_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.8133376070311651,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 1.0
+        },
+        "extra_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.5603739769600876,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "extra_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.38590348964435867,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "extra_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.29208697571619757,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "mixed_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.537923971484237,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "mixed_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.34042641145970093,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "mixed_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.22081138083834914,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "warp_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.23153483432639552,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "warp_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.1261132618410132,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        },
+        "warp_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.08654660197934422,
+          "missing_ink_recall": 0.0,
+          "added_ink_removal": 0.0,
+          "surviving_ink_retention": 1.0
+        }
+      },
+      "repaired_by_variant": {
+        "identity_0": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9936235338341384,
+          "missing_ink_recall": null,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.9902322543184787
+        },
+        "erase_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9790912911682494,
+          "missing_ink_recall": 0.5694731523586423,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.9920930136517563
+        },
+        "erase_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9188007282722767,
+          "missing_ink_recall": 0.31994803845154585,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.9931699054003061
+        },
+        "erase_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.816863931737484,
+          "missing_ink_recall": 0.17222248723942185,
+          "added_ink_removal": null,
+          "surviving_ink_retention": 0.996177360663571
+        },
+        "extra_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.948272754339781,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.9825226161156136,
+          "surviving_ink_retention": 0.9277833800932536
+        },
+        "extra_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.910280604031323,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.9843359748127427,
+          "surviving_ink_retention": 0.8819805277411841
+        },
+        "extra_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.8790835034001937,
+          "missing_ink_recall": null,
+          "added_ink_removal": 0.9851479128332001,
+          "surviving_ink_retention": 0.8471233806478703
+        },
+        "mixed_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.9338947505683799,
+          "missing_ink_recall": 0.4813017413645447,
+          "added_ink_removal": 0.9828899589516893,
+          "surviving_ink_retention": 0.9299941561425188
+        },
+        "mixed_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.8380398488230546,
+          "missing_ink_recall": 0.2323823961778758,
+          "added_ink_removal": 0.9844140830089713,
+          "surviving_ink_retention": 0.8679851746032791
+        },
+        "mixed_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.7108912384888003,
+          "missing_ink_recall": 0.10465171242049758,
+          "added_ink_removal": 0.9854430317506137,
+          "surviving_ink_retention": 0.8185845448197054
+        },
+        "warp_1": {
+          "sources": 800,
+          "macro_stroke_f1": 0.23224977768063162,
+          "missing_ink_recall": 0.004443386783558379,
+          "added_ink_removal": 0.004733923064231594,
+          "surviving_ink_retention": 0.995798594764036
+        },
+        "warp_2": {
+          "sources": 800,
+          "macro_stroke_f1": 0.12761658862857192,
+          "missing_ink_recall": 0.005256927045966532,
+          "added_ink_removal": 0.006324953763073612,
+          "surviving_ink_retention": 0.9947556069212905
+        },
+        "warp_3": {
+          "sources": 800,
+          "macro_stroke_f1": 0.08862578625236152,
+          "missing_ink_recall": 0.006075375903143917,
+          "added_ink_removal": 0.01626352903226807,
+          "surviving_ink_retention": 0.9897248709578864
+        }
+      },
+      "threshold_macro_f1": {
+        "0.3": 0.7212670677989614,
+        "0.4": 0.7213334105557881,
+        "0.5": 0.7198980198599959,
+        "0.6": 0.7171456039086597,
+        "0.7": 0.7128742545674468,
+        "0.8": 0.7059665151126484,
+        "0.9": 0.6912248115156328
+      },
+      "epoch": 3,
+      "updates": 7800,
+      "training_sources": 83200,
+      "train_loss": 0.11935752851172135
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "evaluator": "Learned Perceptual Image Patch Similarity, pretrained AlexNet and v0.1 learned weights; lower is closer",
+  "package": "lpips==0.1.4",
+  "torchvision": "0.29.1",
+  "torch": "2.14.0+cu130",
+  "source": "https://github.com/richzhang/PerceptualSimilarity",
+  "paper": "https://arxiv.org/abs/1801.03924",
+  "alexnet_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+  "calibration_sha256": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+  "preprocessing": "PIL RGB -> float32 [\u22121,1]. Both images retain their stored 512x512 registration and any COCO letterbox bars.",
+  "generated_photo": "COCO photo against generated RGB image. All methods share generation prompt, seed and sampler per triplet.",
+  "repaired_sketch": "Intact human drawings against damaged input, binary proposed repair or unthresholded published grayscale cleanup. Single-channel intensities are repeated in RGB.",
+  "excluded_photo_triplets": [],
+  "self_distance": 0.0,
+  "device": "cpu",
+  "aggregation": "Average paired observations within original source. Bootstrap these independent source means with replacement (10,000 resamples, seed 342, percentile 95% intervals).",
+  "interpretation": "LPIPS measures perceptual appearance under a particular reference and feature network. Appearance can differ across valid generations. Sketch inputs differ from the image distortions used to train LPIPS."
+}

@@ -1,0 +1,75 @@
+{
+  "case_manifest_sha256": "00edd3428b8226d30de93de4d7ad10996c8497c2874d41327fea9eebc9701c54",
+  "scheduled_sources": 260,
+  "matched_sources": 254,
+  "arms": [
+    "raw",
+    "llava",
+    "vit",
+    "published",
+    "published_gan",
+    "classical",
+    "clean"
+  ],
+  "excluded": [
+    {
+      "case_id": "quickdraw_5481819812134912",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5120382812028928",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5352093713956864",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4768372505968640",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4730691348594688",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4654874857832448",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    }
+  ],
+  "flag_counts": {
+    "published": 1,
+    "vit": 3,
+    "raw": 2,
+    "llava": 3,
+    "classical": 1,
+    "clean": 1,
+    "published_gan": 1
+  },
+  "reference": "Frozen ControlNet output using intact sketch, same prompt and generation seed.",
+  "lpips": "LPIPS-Alex v0.1 evaluated at native 512 px using RGB in [-1,1].",
+  "clip": "Normalized CLIP ViT-B/32 image and text embeddings.",
+  "aesthetics": "LAION aesthetic predictor V1 linear head on normalized CLIP ViT-B/32 embeddings.",
+  "contours": "Canny 100/200 on generated luminance against intact sketch upsampled by nearest neighbor; 3px tolerance.",
+  "fid": "Clean-FID 2048D Inception features, matched collection of intact-condition synthetic renders.",
+  "kid": "Unscaled cubic Clean-FID KID, two category-stratified, source-disjoint folds, mean over both directions.",
+  "uncertainty": "2000 paired resamples of original drawings, seed 342."
+}

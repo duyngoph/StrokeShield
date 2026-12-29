@@ -1,0 +1,1744 @@
+{
+  "case_manifest_sha256": "d427d510b9341b7ee0d79f4d9fe7ea35f8c40b0047b787dbcd1830be9d51eab4",
+  "checkpoint_key": "b817c2cc83e6aa4fb1aa0511a1619c6c0ed5d42a65b9fba6925e4fae2284f36d",
+  "validated_renders_sha256": "3faaf48271bfb058826224d1471c5e4b038e0f4b06c968782f49e610fda6a703",
+  "results_sha256": {
+    "per_source.csv": "3f5cf013855f4b6e19bdf1250953d64ce3ed648fd857a4f8a8de147d2baa8bae",
+    "summary.csv": "d6eeb3de39132e5afa182fee640df776a67dd0f5ee71b81102004145ef71dcf3",
+    "paired.csv": "9b1f318461b1fb44af2ccb6e4b65b4675fd29fcb879ceccf110bd03c15b68f18"
+  },
+  "scheduled_sources": 10400,
+  "matched_sources": 10132,
+  "arms": [
+    "raw",
+    "llava",
+    "vit",
+    "published",
+    "published_gan",
+    "classical",
+    "clean"
+  ],
+  "excluded": [
+    {
+      "case_id": "quickdraw_6460097645510656",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5030258086510592",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5571627389550592",
+      "flagged_methods": [
+        "llava",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4678921087877120",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5133694538874880",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4617886201020416",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5965261242892288",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4778933679554560",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5499985913184256",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6345209069699072",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5380352279314432",
+      "flagged_methods": [
+        "llava",
+        "vit",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4820905144352768",
+      "flagged_methods": [
+        "raw",
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5799193232801792",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5344120220418048",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4989196538216448",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6165428416020480",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6042736027238400",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4817240094408704",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5860127573803008",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4843389176512512",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6248981346648064",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5098110789353472",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5103169489076224",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5140996419485696",
+      "flagged_methods": [
+        "published",
+        "published_gan",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4579560542699520",
+      "flagged_methods": [
+        "raw",
+        "vit",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6389703936835584",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6510011964456960",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5244942446231552",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6515302370115584",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6670640989863936",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4921101425573888",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5039678174527488",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6672608684670976",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6045601592508416",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5150495276531712",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5181813204975616",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5447811183149056",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6342648342249472",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6476519507492864",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6039131278802944",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5706310404276224",
+      "flagged_methods": [
+        "raw",
+        "published",
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5869725282205696",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5912590951645184",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6728437907587072",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6255385562316800",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6519731307675648",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4696627312852992",
+      "flagged_methods": [
+        "raw",
+        "vit",
+        "published",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5592940447531008",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5850539059314688",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5566842242334720",
+      "flagged_methods": [
+        "llava",
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5547734016720896",
+      "flagged_methods": [
+        "vit",
+        "published",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5169286194659328",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5754443242930176",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6214375855620096",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4980870727335936",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4935083037294592",
+      "flagged_methods": [
+        "raw",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6696945714200576",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6031313410719744",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5177596083961856",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4869600556613632",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6734399242502144",
+      "flagged_methods": [
+        "raw",
+        "published",
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5360658851823616",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4674871588028416",
+      "flagged_methods": [
+        "llava",
+        "vit",
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5810669955842048",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5490156209438720",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6123496579006464",
+      "flagged_methods": [
+        "llava",
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5254564129275904",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5530434005893120",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5693374243799040",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "published_gan",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5784135207485440",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4543772408938496",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4672730647494656",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5889543100170240",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6311423548325888",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5098678261907456",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6623041624735744",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6584795008073728",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5481819812134912",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6090535993344000",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5193113884688384",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5540321356152832",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6469057752596480",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4733661452697600",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4748262227574784",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6711259565129728",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5878251530485760",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5707778691694592",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6193267601309696",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6001558011510784",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6461527869620224",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5146896517562368",
+      "flagged_methods": [
+        "vit",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6271966551998464",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6080948623900672",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6228157218684928",
+      "flagged_methods": [
+        "vit",
+        "published",
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4950456994365440",
+      "flagged_methods": [
+        "llava",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5537270402646016",
+      "flagged_methods": [
+        "published",
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5534535632551936",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5380595465060352",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5400465661493248",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4919080983199744",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6281224492417024",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6218321609359360",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4702803106725888",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6417503783747584",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5943845986500608",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5513624325980160",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6416562531598336",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6391890695946240",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6659503346941952",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6739543384391680",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5071150419804160",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5207659835817984",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5534817896628224",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6325976017403904",
+      "flagged_methods": [
+        "raw",
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4520172805160960",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6057964639092736",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4522668449595392",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5998850324037632",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5359675505639424",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4571663171584000",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5206648371019776",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4611499463016448",
+      "flagged_methods": [
+        "published",
+        "classical",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5568235975999488",
+      "flagged_methods": [
+        "vit",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5421061204082688",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5596280053039104",
+      "flagged_methods": [
+        "raw",
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4585384870674432",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5774869335638016",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5623819484004352",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6073193200615424",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4645234266865664",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5423218938609664",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6056863969837056",
+      "flagged_methods": [
+        "published",
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6305759002361856",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5157007944318976",
+      "flagged_methods": [
+        "published_gan",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4835160006590464",
+      "flagged_methods": [
+        "llava",
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6754959922036736",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit",
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4924054903455744",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5603007880232960",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5372298427105280",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5120382812028928",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5429792386056192",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5459744485539840",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5552808520581120",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5430449184702464",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6001469595582464",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6319498770513920",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4538485421637632",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5352093713956864",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4695025537515520",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5293547941003264",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6044727684104192",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4687004971302912",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5554783534448640",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5716454412386304",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5906610310348800",
+      "flagged_methods": [
+        "raw",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6116204332711936",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5394466598813696",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6067619159343104",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6523707910520832",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5715351524343808",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5632540545122304",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6523325222223872",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6620653589364736",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6493834227744768",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4973714791727104",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5730056468955136",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5786427059077120",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4902705493442560",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4961989480677376",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6707421273653248",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6440130795536384",
+      "flagged_methods": [
+        "llava",
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5681876683456512",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5919683133833216",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4768372505968640",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5809760341327872",
+      "flagged_methods": [
+        "vit",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4857048447582208",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6717498340671488",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5436429452705792",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6320591655141376",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5580745185689600",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4747918210760704",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5702562806235136",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5617274553630720",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5448553960833024",
+      "flagged_methods": [
+        "published_gan",
+        "classical",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6158501741068288",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4814225190944768",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5079027238830080",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6427232706756608",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5463851342495744",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6391693781762048",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6582870392963072",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4731977242509312",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5952307642499072",
+      "flagged_methods": [
+        "raw",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6165028996644864",
+      "flagged_methods": [
+        "raw",
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6155351193812992",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6037126548291584",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5363707284553728",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6033841758142464",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6172782536687616",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5841796200398848",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5867425193000960",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5218050380922880",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5728146454216704",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5644037484707840",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6095702620897280",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5220242223529984",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5030843846230016",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6739916727779328",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5840529117937664",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6091383209197568",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4547127856332800",
+      "flagged_methods": [
+        "raw",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6695058415812608",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5140293542215680",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6378617036603392",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6720299837947904",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5714975798591488",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4735432019410944",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit",
+        "published",
+        "published_gan",
+        "classical",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6618865423351808",
+      "flagged_methods": [
+        "raw",
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4511454692638720",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5306269680271360",
+      "flagged_methods": [
+        "vit",
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5588816704307200",
+      "flagged_methods": [
+        "raw",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5044590342045696",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4762248436252672",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4583103337070592",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4901014069051392",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5031026218762240",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4704206785085440",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4730691348594688",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6054836229373952",
+      "flagged_methods": [
+        "vit",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5165513200107520",
+      "flagged_methods": [
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4936701602430976",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6263378127355904",
+      "flagged_methods": [
+        "vit"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4747269251268608",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4667157860319232",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5355709103341568",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5018510730199040",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4654874857832448",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4721362193088512",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5572535104045056",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6432683829755904",
+      "flagged_methods": [
+        "published",
+        "published_gan",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6061014002958336",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "vit",
+        "published",
+        "published_gan",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6659600168255488",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4642349193887744",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5380537046794240",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6113352956772352",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6198901847621632",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6658921445982208",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "classical",
+        "clean"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4792008000405504",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5211767200284672",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4645667928539136",
+      "flagged_methods": [
+        "raw",
+        "llava",
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5672746136633344",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6084025779224576",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5946645327904768",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5584535997644800",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4660430750351360",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6228603928838144",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6173356988563456",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6089148186230784",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5758493149626368",
+      "flagged_methods": [
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6612709393039360",
+      "flagged_methods": [
+        "llava"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6231779969073152",
+      "flagged_methods": [
+        "llava",
+        "published_gan"
+      ]
+    },
+    {
+      "case_id": "quickdraw_6090140625666048",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5220504237506560",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_4661739964596224",
+      "flagged_methods": [
+        "classical"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5690754833842176",
+      "flagged_methods": [
+        "raw"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5525174956851200",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5690690912649216",
+      "flagged_methods": [
+        "published"
+      ]
+    },
+    {
+      "case_id": "quickdraw_5109041057497088",
+      "flagged_methods": [
+        "clean"
+      ]
+    }
+  ],
+  "flag_counts": {
+    "published": 50,
+    "published_gan": 60,
+    "llava": 59,
+    "clean": 43,
+    "classical": 59,
+    "raw": 48,
+    "vit": 45
+  },
+  "reference": "Frozen ControlNet output using intact sketch, same prompt and generation seed.",
+  "lpips": "LPIPS-Alex v0.1 evaluated at native 512 px using RGB in [-1,1].",
+  "clip": "Normalized CLIP ViT-B/32 image and text embeddings.",
+  "aesthetics": "LAION aesthetic predictor V1 linear head on normalized CLIP ViT-B/32 embeddings.",
+  "contours": "Canny 100/200 on generated luminance against intact sketch upsampled by nearest neighbor; 3px tolerance.",
+  "fid": "Clean-FID 2048D Inception features, matched collection of intact-condition synthetic renders.",
+  "kid": "Unscaled cubic Clean-FID KID, two category-stratified, source-disjoint folds, mean over both directions.",
+  "uncertainty": "2000 paired resamples of original drawings, seed 342."
+}

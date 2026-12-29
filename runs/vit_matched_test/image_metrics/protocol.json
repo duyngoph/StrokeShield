@@ -1,0 +1,1063 @@
+{
+  "scheduled": 10400,
+  "matched": 10105,
+  "original_scored": 10132,
+  "case_manifest_sha256": "d427d510b9341b7ee0d79f4d9fe7ea35f8c40b0047b787dbcd1830be9d51eab4",
+  "baseline_protocol_sha256": "f4e288caa0268ce96990f9e774cb6dae7dd52f1987c2c439a3491c6a5fe70ac2",
+  "arms": [
+    "raw",
+    "llava",
+    "vit",
+    "published",
+    "published_gan",
+    "classical",
+    "clean",
+    "vit_matched"
+  ],
+  "flags": {
+    "quickdraw_6460097645510656": [
+      "published"
+    ],
+    "quickdraw_5030258086510592": [
+      "published_gan"
+    ],
+    "quickdraw_5571627389550592": [
+      "llava",
+      "clean"
+    ],
+    "quickdraw_4678921087877120": [
+      "published"
+    ],
+    "quickdraw_5443957137866752": [
+      "vit_matched"
+    ],
+    "quickdraw_5133694538874880": [
+      "classical"
+    ],
+    "quickdraw_4617886201020416": [
+      "classical"
+    ],
+    "quickdraw_5965261242892288": [
+      "published"
+    ],
+    "quickdraw_4778933679554560": [
+      "classical"
+    ],
+    "quickdraw_5499985913184256": [
+      "raw"
+    ],
+    "quickdraw_6345209069699072": [
+      "raw",
+      "vit_matched"
+    ],
+    "quickdraw_5380352279314432": [
+      "llava",
+      "vit",
+      "clean",
+      "vit_matched"
+    ],
+    "quickdraw_4820905144352768": [
+      "raw",
+      "llava"
+    ],
+    "quickdraw_5799193232801792": [
+      "clean"
+    ],
+    "quickdraw_5344120220418048": [
+      "published_gan",
+      "vit_matched"
+    ],
+    "quickdraw_4989196538216448": [
+      "classical"
+    ],
+    "quickdraw_6165428416020480": [
+      "clean"
+    ],
+    "quickdraw_6042736027238400": [
+      "published"
+    ],
+    "quickdraw_4817240094408704": [
+      "raw"
+    ],
+    "quickdraw_5860127573803008": [
+      "classical"
+    ],
+    "quickdraw_4843389176512512": [
+      "published"
+    ],
+    "quickdraw_6152560287154176": [
+      "vit_matched"
+    ],
+    "quickdraw_6248981346648064": [
+      "published"
+    ],
+    "quickdraw_5098110789353472": [
+      "raw"
+    ],
+    "quickdraw_5103169489076224": [
+      "clean"
+    ],
+    "quickdraw_5439448093294592": [
+      "vit_matched"
+    ],
+    "quickdraw_5140996419485696": [
+      "published",
+      "published_gan",
+      "classical"
+    ],
+    "quickdraw_4579560542699520": [
+      "raw",
+      "vit",
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_6389703936835584": [
+      "vit"
+    ],
+    "quickdraw_6510011964456960": [
+      "published"
+    ],
+    "quickdraw_5244942446231552": [
+      "published_gan"
+    ],
+    "quickdraw_6515302370115584": [
+      "vit"
+    ],
+    "quickdraw_6670640989863936": [
+      "classical"
+    ],
+    "quickdraw_4921101425573888": [
+      "vit"
+    ],
+    "quickdraw_5039678174527488": [
+      "published"
+    ],
+    "quickdraw_6672608684670976": [
+      "llava",
+      "vit_matched"
+    ],
+    "quickdraw_6045601592508416": [
+      "published"
+    ],
+    "quickdraw_5150495276531712": [
+      "vit"
+    ],
+    "quickdraw_5181813204975616": [
+      "vit"
+    ],
+    "quickdraw_5556357841289216": [
+      "vit_matched"
+    ],
+    "quickdraw_5447811183149056": [
+      "published_gan"
+    ],
+    "quickdraw_6342648342249472": [
+      "vit"
+    ],
+    "quickdraw_4648006215270400": [
+      "vit_matched"
+    ],
+    "quickdraw_6476519507492864": [
+      "clean"
+    ],
+    "quickdraw_6039131278802944": [
+      "published_gan"
+    ],
+    "quickdraw_5706310404276224": [
+      "raw",
+      "published",
+      "published_gan",
+      "vit_matched"
+    ],
+    "quickdraw_5869725282205696": [
+      "published"
+    ],
+    "quickdraw_5912590951645184": [
+      "published_gan"
+    ],
+    "quickdraw_5019206682673152": [
+      "vit_matched"
+    ],
+    "quickdraw_6728437907587072": [
+      "clean",
+      "vit_matched"
+    ],
+    "quickdraw_6255385562316800": [
+      "vit"
+    ],
+    "quickdraw_6519731307675648": [
+      "published"
+    ],
+    "quickdraw_4696627312852992": [
+      "raw",
+      "vit",
+      "published",
+      "classical"
+    ],
+    "quickdraw_5592940447531008": [
+      "llava"
+    ],
+    "quickdraw_5850539059314688": [
+      "raw",
+      "llava",
+      "published_gan",
+      "vit_matched"
+    ],
+    "quickdraw_5566842242334720": [
+      "llava",
+      "vit"
+    ],
+    "quickdraw_5547734016720896": [
+      "vit",
+      "published",
+      "classical"
+    ],
+    "quickdraw_5169286194659328": [
+      "llava"
+    ],
+    "quickdraw_5754443242930176": [
+      "published"
+    ],
+    "quickdraw_6214375855620096": [
+      "classical"
+    ],
+    "quickdraw_4980870727335936": [
+      "published_gan"
+    ],
+    "quickdraw_4935083037294592": [
+      "raw",
+      "classical"
+    ],
+    "quickdraw_6696945714200576": [
+      "vit"
+    ],
+    "quickdraw_6031313410719744": [
+      "published_gan"
+    ],
+    "quickdraw_5177596083961856": [
+      "vit",
+      "vit_matched"
+    ],
+    "quickdraw_4869600556613632": [
+      "published"
+    ],
+    "quickdraw_6734399242502144": [
+      "raw",
+      "published",
+      "published_gan"
+    ],
+    "quickdraw_5360658851823616": [
+      "published"
+    ],
+    "quickdraw_4674871588028416": [
+      "llava",
+      "vit",
+      "published"
+    ],
+    "quickdraw_5810669955842048": [
+      "published_gan"
+    ],
+    "quickdraw_5490156209438720": [
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_6123496579006464": [
+      "llava",
+      "vit"
+    ],
+    "quickdraw_5254564129275904": [
+      "vit"
+    ],
+    "quickdraw_5530434005893120": [
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_5693374243799040": [
+      "raw",
+      "llava",
+      "published_gan",
+      "clean",
+      "vit_matched"
+    ],
+    "quickdraw_5784135207485440": [
+      "llava"
+    ],
+    "quickdraw_4543772408938496": [
+      "published"
+    ],
+    "quickdraw_4672730647494656": [
+      "vit"
+    ],
+    "quickdraw_5889543100170240": [
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_6311423548325888": [
+      "classical"
+    ],
+    "quickdraw_5098678261907456": [
+      "published"
+    ],
+    "quickdraw_6623041624735744": [
+      "published_gan"
+    ],
+    "quickdraw_6584795008073728": [
+      "published_gan"
+    ],
+    "quickdraw_5481819812134912": [
+      "published"
+    ],
+    "quickdraw_6090535993344000": [
+      "raw"
+    ],
+    "quickdraw_5193113884688384": [
+      "classical"
+    ],
+    "quickdraw_4981040512761856": [
+      "vit_matched"
+    ],
+    "quickdraw_5540321356152832": [
+      "clean"
+    ],
+    "quickdraw_6469057752596480": [
+      "llava"
+    ],
+    "quickdraw_6402753746173952": [
+      "vit_matched"
+    ],
+    "quickdraw_4733661452697600": [
+      "published"
+    ],
+    "quickdraw_5687600184557568": [
+      "vit_matched"
+    ],
+    "quickdraw_4748262227574784": [
+      "vit"
+    ],
+    "quickdraw_6711259565129728": [
+      "raw"
+    ],
+    "quickdraw_5878251530485760": [
+      "raw",
+      "llava",
+      "vit",
+      "vit_matched"
+    ],
+    "quickdraw_5707778691694592": [
+      "classical"
+    ],
+    "quickdraw_6193267601309696": [
+      "llava"
+    ],
+    "quickdraw_6001558011510784": [
+      "llava",
+      "vit_matched"
+    ],
+    "quickdraw_4560878676475904": [
+      "vit_matched"
+    ],
+    "quickdraw_6461527869620224": [
+      "published_gan"
+    ],
+    "quickdraw_5680171531108352": [
+      "vit_matched"
+    ],
+    "quickdraw_5146896517562368": [
+      "vit",
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_6271966551998464": [
+      "published"
+    ],
+    "quickdraw_6080948623900672": [
+      "clean"
+    ],
+    "quickdraw_6228157218684928": [
+      "vit",
+      "published",
+      "published_gan"
+    ],
+    "quickdraw_4950456994365440": [
+      "llava",
+      "clean"
+    ],
+    "quickdraw_5537270402646016": [
+      "published",
+      "published_gan"
+    ],
+    "quickdraw_5534535632551936": [
+      "vit",
+      "vit_matched"
+    ],
+    "quickdraw_5380595465060352": [
+      "llava",
+      "vit_matched"
+    ],
+    "quickdraw_5400465661493248": [
+      "published_gan"
+    ],
+    "quickdraw_4919080983199744": [
+      "llava"
+    ],
+    "quickdraw_6281224492417024": [
+      "published_gan"
+    ],
+    "quickdraw_6565881884704768": [
+      "vit_matched"
+    ],
+    "quickdraw_6218321609359360": [
+      "clean"
+    ],
+    "quickdraw_4702803106725888": [
+      "raw",
+      "llava",
+      "clean",
+      "vit_matched"
+    ],
+    "quickdraw_6417503783747584": [
+      "published_gan"
+    ],
+    "quickdraw_5943845986500608": [
+      "vit"
+    ],
+    "quickdraw_5513624325980160": [
+      "classical"
+    ],
+    "quickdraw_6416562531598336": [
+      "published_gan"
+    ],
+    "quickdraw_6391890695946240": [
+      "clean"
+    ],
+    "quickdraw_6659503346941952": [
+      "raw",
+      "llava",
+      "vit",
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_6739543384391680": [
+      "vit",
+      "vit_matched"
+    ],
+    "quickdraw_5071150419804160": [
+      "classical"
+    ],
+    "quickdraw_5207659835817984": [
+      "published"
+    ],
+    "quickdraw_5534817896628224": [
+      "classical"
+    ],
+    "quickdraw_6325976017403904": [
+      "raw",
+      "llava"
+    ],
+    "quickdraw_4520172805160960": [
+      "llava"
+    ],
+    "quickdraw_6057964639092736": [
+      "raw"
+    ],
+    "quickdraw_4522668449595392": [
+      "llava"
+    ],
+    "quickdraw_5998850324037632": [
+      "clean"
+    ],
+    "quickdraw_5359675505639424": [
+      "published"
+    ],
+    "quickdraw_4571663171584000": [
+      "clean"
+    ],
+    "quickdraw_5206648371019776": [
+      "clean"
+    ],
+    "quickdraw_4611499463016448": [
+      "published",
+      "classical",
+      "clean"
+    ],
+    "quickdraw_5568235975999488": [
+      "vit",
+      "clean"
+    ],
+    "quickdraw_5421061204082688": [
+      "published_gan"
+    ],
+    "quickdraw_5596280053039104": [
+      "raw",
+      "vit"
+    ],
+    "quickdraw_5979952165945344": [
+      "vit_matched"
+    ],
+    "quickdraw_5728110685192192": [
+      "vit_matched"
+    ],
+    "quickdraw_4585384870674432": [
+      "classical"
+    ],
+    "quickdraw_5774869335638016": [
+      "raw",
+      "llava",
+      "vit",
+      "vit_matched"
+    ],
+    "quickdraw_5623819484004352": [
+      "clean"
+    ],
+    "quickdraw_6073193200615424": [
+      "llava"
+    ],
+    "quickdraw_4645234266865664": [
+      "classical"
+    ],
+    "quickdraw_5423218938609664": [
+      "raw",
+      "llava",
+      "vit",
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_6056863969837056": [
+      "published",
+      "published_gan"
+    ],
+    "quickdraw_6305759002361856": [
+      "llava"
+    ],
+    "quickdraw_5157007944318976": [
+      "published_gan",
+      "clean"
+    ],
+    "quickdraw_4835160006590464": [
+      "llava",
+      "vit"
+    ],
+    "quickdraw_6754959922036736": [
+      "raw",
+      "llava",
+      "vit",
+      "published_gan"
+    ],
+    "quickdraw_4924054903455744": [
+      "llava"
+    ],
+    "quickdraw_5603007880232960": [
+      "published_gan"
+    ],
+    "quickdraw_5372298427105280": [
+      "clean"
+    ],
+    "quickdraw_5120382812028928": [
+      "vit"
+    ],
+    "quickdraw_5429792386056192": [
+      "published_gan"
+    ],
+    "quickdraw_5459744485539840": [
+      "published"
+    ],
+    "quickdraw_5552808520581120": [
+      "vit"
+    ],
+    "quickdraw_5430449184702464": [
+      "clean"
+    ],
+    "quickdraw_6001469595582464": [
+      "published_gan"
+    ],
+    "quickdraw_6319498770513920": [
+      "llava"
+    ],
+    "quickdraw_4538485421637632": [
+      "published_gan"
+    ],
+    "quickdraw_5352093713956864": [
+      "raw",
+      "llava",
+      "vit",
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_4695025537515520": [
+      "published_gan"
+    ],
+    "quickdraw_4656486896631808": [
+      "vit_matched"
+    ],
+    "quickdraw_5293547941003264": [
+      "llava"
+    ],
+    "quickdraw_6044727684104192": [
+      "llava"
+    ],
+    "quickdraw_4687004971302912": [
+      "vit"
+    ],
+    "quickdraw_5554783534448640": [
+      "raw",
+      "llava",
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_5716454412386304": [
+      "published"
+    ],
+    "quickdraw_5906610310348800": [
+      "raw",
+      "classical"
+    ],
+    "quickdraw_6116204332711936": [
+      "published"
+    ],
+    "quickdraw_5394466598813696": [
+      "classical"
+    ],
+    "quickdraw_6067619159343104": [
+      "clean"
+    ],
+    "quickdraw_6523707910520832": [
+      "clean"
+    ],
+    "quickdraw_5715351524343808": [
+      "clean"
+    ],
+    "quickdraw_5632540545122304": [
+      "clean"
+    ],
+    "quickdraw_6523325222223872": [
+      "llava"
+    ],
+    "quickdraw_6620653589364736": [
+      "classical"
+    ],
+    "quickdraw_6493834227744768": [
+      "llava"
+    ],
+    "quickdraw_4973714791727104": [
+      "published_gan"
+    ],
+    "quickdraw_5730056468955136": [
+      "raw"
+    ],
+    "quickdraw_5786427059077120": [
+      "llava"
+    ],
+    "quickdraw_4902705493442560": [
+      "published"
+    ],
+    "quickdraw_4961989480677376": [
+      "classical"
+    ],
+    "quickdraw_6707421273653248": [
+      "classical"
+    ],
+    "quickdraw_4679030726983680": [
+      "vit_matched"
+    ],
+    "quickdraw_6440130795536384": [
+      "llava",
+      "published_gan"
+    ],
+    "quickdraw_6526370836381696": [
+      "vit_matched"
+    ],
+    "quickdraw_5681876683456512": [
+      "published_gan"
+    ],
+    "quickdraw_5919683133833216": [
+      "clean"
+    ],
+    "quickdraw_4768372505968640": [
+      "raw",
+      "llava",
+      "vit",
+      "clean",
+      "vit_matched"
+    ],
+    "quickdraw_5809760341327872": [
+      "vit",
+      "clean"
+    ],
+    "quickdraw_4857048447582208": [
+      "published_gan"
+    ],
+    "quickdraw_6016751894528000": [
+      "vit_matched"
+    ],
+    "quickdraw_6717498340671488": [
+      "published_gan"
+    ],
+    "quickdraw_5436429452705792": [
+      "llava"
+    ],
+    "quickdraw_6320591655141376": [
+      "classical"
+    ],
+    "quickdraw_5580745185689600": [
+      "raw",
+      "llava",
+      "vit"
+    ],
+    "quickdraw_4658112357203968": [
+      "vit_matched"
+    ],
+    "quickdraw_4747918210760704": [
+      "published_gan"
+    ],
+    "quickdraw_5702562806235136": [
+      "classical"
+    ],
+    "quickdraw_5811871619743744": [
+      "vit_matched"
+    ],
+    "quickdraw_5617274553630720": [
+      "classical"
+    ],
+    "quickdraw_5448553960833024": [
+      "published_gan",
+      "classical",
+      "clean"
+    ],
+    "quickdraw_6158501741068288": [
+      "published"
+    ],
+    "quickdraw_4814225190944768": [
+      "classical"
+    ],
+    "quickdraw_5079027238830080": [
+      "clean"
+    ],
+    "quickdraw_6103120633397248": [
+      "vit_matched"
+    ],
+    "quickdraw_6427232706756608": [
+      "published"
+    ],
+    "quickdraw_5463851342495744": [
+      "llava"
+    ],
+    "quickdraw_6391693781762048": [
+      "published_gan",
+      "vit_matched"
+    ],
+    "quickdraw_6582870392963072": [
+      "raw"
+    ],
+    "quickdraw_6269025841577984": [
+      "vit_matched"
+    ],
+    "quickdraw_4731977242509312": [
+      "raw"
+    ],
+    "quickdraw_5952307642499072": [
+      "raw",
+      "clean"
+    ],
+    "quickdraw_6165028996644864": [
+      "raw",
+      "llava",
+      "vit_matched"
+    ],
+    "quickdraw_6155351193812992": [
+      "classical"
+    ],
+    "quickdraw_5714510671249408": [
+      "vit_matched"
+    ],
+    "quickdraw_6037126548291584": [
+      "published_gan"
+    ],
+    "quickdraw_5363707284553728": [
+      "llava"
+    ],
+    "quickdraw_6033841758142464": [
+      "published"
+    ],
+    "quickdraw_6172782536687616": [
+      "published_gan"
+    ],
+    "quickdraw_5841796200398848": [
+      "published"
+    ],
+    "quickdraw_5867425193000960": [
+      "classical"
+    ],
+    "quickdraw_5218050380922880": [
+      "classical"
+    ],
+    "quickdraw_5728146454216704": [
+      "raw"
+    ],
+    "quickdraw_5644037484707840": [
+      "published_gan"
+    ],
+    "quickdraw_6095702620897280": [
+      "clean"
+    ],
+    "quickdraw_5220242223529984": [
+      "clean"
+    ],
+    "quickdraw_5030843846230016": [
+      "clean"
+    ],
+    "quickdraw_6739916727779328": [
+      "published"
+    ],
+    "quickdraw_5840529117937664": [
+      "published_gan"
+    ],
+    "quickdraw_6091383209197568": [
+      "raw"
+    ],
+    "quickdraw_4547127856332800": [
+      "raw",
+      "classical"
+    ],
+    "quickdraw_6695058415812608": [
+      "raw",
+      "vit_matched"
+    ],
+    "quickdraw_5140293542215680": [
+      "published_gan"
+    ],
+    "quickdraw_6378617036603392": [
+      "llava"
+    ],
+    "quickdraw_6720299837947904": [
+      "llava"
+    ],
+    "quickdraw_6720405597323264": [
+      "vit_matched"
+    ],
+    "quickdraw_5714975798591488": [
+      "clean"
+    ],
+    "quickdraw_4735432019410944": [
+      "raw",
+      "llava",
+      "vit",
+      "published",
+      "published_gan",
+      "classical",
+      "clean",
+      "vit_matched"
+    ],
+    "quickdraw_6618865423351808": [
+      "raw",
+      "llava",
+      "vit_matched"
+    ],
+    "quickdraw_4511454692638720": [
+      "classical"
+    ],
+    "quickdraw_5306269680271360": [
+      "vit",
+      "published_gan"
+    ],
+    "quickdraw_5588816704307200": [
+      "raw",
+      "classical"
+    ],
+    "quickdraw_5044590342045696": [
+      "classical"
+    ],
+    "quickdraw_4762248436252672": [
+      "raw",
+      "vit_matched"
+    ],
+    "quickdraw_4583103337070592": [
+      "clean"
+    ],
+    "quickdraw_4901014069051392": [
+      "vit",
+      "vit_matched"
+    ],
+    "quickdraw_5031026218762240": [
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_4704206785085440": [
+      "published_gan"
+    ],
+    "quickdraw_4730691348594688": [
+      "llava"
+    ],
+    "quickdraw_6054836229373952": [
+      "vit",
+      "clean",
+      "vit_matched"
+    ],
+    "quickdraw_5165513200107520": [
+      "clean"
+    ],
+    "quickdraw_4936701602430976": [
+      "classical"
+    ],
+    "quickdraw_6263378127355904": [
+      "vit"
+    ],
+    "quickdraw_4747269251268608": [
+      "raw"
+    ],
+    "quickdraw_4667157860319232": [
+      "llava"
+    ],
+    "quickdraw_5571551510396928": [
+      "vit_matched"
+    ],
+    "quickdraw_5355709103341568": [
+      "published_gan"
+    ],
+    "quickdraw_5018510730199040": [
+      "published"
+    ],
+    "quickdraw_4654874857832448": [
+      "published_gan"
+    ],
+    "quickdraw_4721362193088512": [
+      "published"
+    ],
+    "quickdraw_5572535104045056": [
+      "published"
+    ],
+    "quickdraw_6432683829755904": [
+      "published",
+      "published_gan",
+      "classical"
+    ],
+    "quickdraw_6061014002958336": [
+      "raw",
+      "llava",
+      "vit",
+      "published",
+      "published_gan",
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_6659600168255488": [
+      "classical"
+    ],
+    "quickdraw_4642349193887744": [
+      "llava",
+      "vit_matched"
+    ],
+    "quickdraw_5380537046794240": [
+      "published_gan"
+    ],
+    "quickdraw_5208106256564224": [
+      "vit_matched"
+    ],
+    "quickdraw_6113352956772352": [
+      "llava",
+      "vit_matched"
+    ],
+    "quickdraw_6198901847621632": [
+      "published"
+    ],
+    "quickdraw_6658921445982208": [
+      "raw",
+      "llava",
+      "classical",
+      "clean",
+      "vit_matched"
+    ],
+    "quickdraw_4792008000405504": [
+      "published_gan"
+    ],
+    "quickdraw_5211767200284672": [
+      "raw"
+    ],
+    "quickdraw_4645667928539136": [
+      "raw",
+      "llava",
+      "classical",
+      "vit_matched"
+    ],
+    "quickdraw_5672746136633344": [
+      "classical"
+    ],
+    "quickdraw_6084025779224576": [
+      "published_gan"
+    ],
+    "quickdraw_5946645327904768": [
+      "published_gan"
+    ],
+    "quickdraw_5584535997644800": [
+      "published"
+    ],
+    "quickdraw_4660430750351360": [
+      "raw"
+    ],
+    "quickdraw_6228603928838144": [
+      "classical"
+    ],
+    "quickdraw_6173356988563456": [
+      "published_gan"
+    ],
+    "quickdraw_6089148186230784": [
+      "published_gan"
+    ],
+    "quickdraw_5758493149626368": [
+      "published_gan"
+    ],
+    "quickdraw_6612709393039360": [
+      "llava"
+    ],
+    "quickdraw_6231779969073152": [
+      "llava",
+      "published_gan"
+    ],
+    "quickdraw_6090140625666048": [
+      "classical"
+    ],
+    "quickdraw_5220504237506560": [
+      "classical"
+    ],
+    "quickdraw_4661739964596224": [
+      "classical"
+    ],
+    "quickdraw_5763666504843264": [
+      "vit_matched"
+    ],
+    "quickdraw_5690754833842176": [
+      "raw",
+      "vit_matched"
+    ],
+    "quickdraw_5525174956851200": [
+      "published",
+      "vit_matched"
+    ],
+    "quickdraw_5690690912649216": [
+      "published"
+    ],
+    "quickdraw_5109041057497088": [
+      "clean"
+    ]
+  },
+  "flag_counts": {
+    "published": 50,
+    "published_gan": 60,
+    "llava": 59,
+    "clean": 43,
+    "vit_matched": 69,
+    "classical": 59,
+    "raw": 48,
+    "vit": 45
+  },
+  "archive_feature_cache": "b817c2cc83e6aa4fb1aa0511a1619c6c0ed5d42a65b9fba6925e4fae2284f36d",
+  "cache": "f204c7b871b157e1048ae71ecbe3e8176b8081e5a3d1bccbc8bac0107e128bc8",
+  "sketch_checkpoint": "72e27761f37c3d1515b8d8e021379e8b63c37a36de0a78310a54e6d92e83bfc3",
+  "validation_epoch": 2,
+  "validation_threshold": 0.4,
+  "calibration_sha256": "9267ba7859e9ddbbd3abd08d8b1e37a16c3cbc7880b15a46c30f204ccda4b038",
+  "results_sha256": {
+    "per_source.csv": "787fc092e4d88ed9d7a931fbac4a44df2cceb3a5f3cbb467eb88ce5c6b1e2d87",
+    "summary.csv": "7afe3e3e2069dd87cb83c507909b11a73b14ebf28bfc36d26c542435399fbd3a",
+    "paired.csv": "1bfbe4cbac0eb5637579393a3dea98a14d8f9340c8837fb3e8fbf00c0ec33aae"
+  }
+}
